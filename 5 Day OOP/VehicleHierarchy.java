@@ -2,7 +2,7 @@
 public class VehicleHierarchy {
     public static void main(String[] args) {
         Vehicle obj;
-        obj = new Bike("kk" , 2000);
+        obj = new Bike("kk" , 2000, 00);
         obj.display();
         obj = new Car("Mm" , 4000);      
         obj.display();
@@ -25,14 +25,15 @@ class Vehicle{
 }
 
 class Bike extends Vehicle{
-
-    Bike(String brand, int speed){
+    int no;
+    Bike(String brand, int speed, int no){
         super(brand, speed);
     }
 
     void display(){
         System.out.println("Bike Brand: " + brand);
         System.out.println("Bike Speed: " + speed);
+        System.out.println("Bike No: " + no);
     }
 }
 

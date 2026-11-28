@@ -1,0 +1,1 @@
+Demo1 obj2 = new Demo1();

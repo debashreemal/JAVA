@@ -1,46 +1,52 @@
 
 public class EmployeeMultilevel {
     public static void main(String[] args) {
-        Person obj;
-        obj = new Employee("Computer", "Deb");
+        Manager obj = new Manager("Debashree", "D101", 1000000, "Computer");
         obj.display();
     }
 }
 
 class Person{
-    String branch;
+    String name;
 
-    Person(String branch){
-        this.branch = branch;
+    Person(String name){
+        this.name = name;
     }
 
     void display(){
-        System.out.println(" Branch: " + branch);
+        System.out.println("Name: " + name);
     }
 }
 
 class Employee extends Person{
-    String ename;
+    String eid;
+    int salary;
 
-    Employee(String branch, String ename){
-        super(branch);
-        this.ename = ename;
+    Employee(String name, String eid, int salary){
+        super(name);
+        this.eid = eid;
+        this.salary = salary;
     }
 
+    @Override   
     void display(){
-        System.out.println("Employee name: " + ename);
+        super.display();
+        System.out.println("Employee ID: " + eid);
+        System.out.println("Employee Salary: " + salary);
     }
 }
 
 class Manager extends Employee{
-    String mname;
+    String branch;
 
-    Manager(String branch, String mname){
-        super(branch);
-        this.mname = mname;
+    Manager(String name, String eid, int salary, String branch){
+        super(name, eid, salary);
+        this.branch = branch;
     } 
 
+    @Override
     void display(){
-        System.out.println("Manager name: " + mname);
+        super.display();
+        System.out.println("Employee Branch: " + branch);
     }
 }
