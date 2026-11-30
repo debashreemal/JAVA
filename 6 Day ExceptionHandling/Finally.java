@@ -7,7 +7,7 @@ public class Finally {
         }catch(ArithmeticException e){
             System.out.println("Calculation Failed");
         }finally{
-            System.out.println("Cleanip Setup");
+            System.out.println("Cleanup Setup");
         }
     }
 }

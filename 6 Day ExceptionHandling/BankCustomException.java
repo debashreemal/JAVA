@@ -1,4 +1,4 @@
-public class CustomExceptionBank {
+public class BankCustomException {
     public static void main(String[] args) {
         Bank a = new Bank();
         try{
