@@ -1,8 +1,8 @@
-public class StaticInstance{
+public class StaticInstanceVar{
     static String college = "saraswati"; //static variable is shared by all objects of the class
     String student; //instance variable is unique to each object of the class
 
-    StaticInstance(String student){
+    StaticInstanceVar(String student){
         this.student = student;
     }
 
@@ -12,14 +12,14 @@ public class StaticInstance{
 
     public static void main(String[] args) {
         //2 objects has own copy
-        StaticInstance a = new StaticInstance("Ramesh");
-        StaticInstance b = new StaticInstance("Suresh");
+        StaticInstanceVar a = new StaticInstanceVar("Ramesh");
+        StaticInstanceVar b = new StaticInstanceVar("Suresh");
 
         System.out.println("Before change: ");
         a.show();
         b.show();
 
-        StaticInstance.college = "The Tech Academy"; //change in static variable will reflect in all objects
+        StaticInstanceVar.college = "The Tech Academy"; //change in static variable will reflect in all objects
         System.out.println("After change: ");
         a.show();
         b.show();
