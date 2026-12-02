@@ -17,7 +17,7 @@ class InvalidMarksException extends Exception{
 
 class Student{
     void marks(int m) throws InvalidMarksException{
-        if( m <= 0 || m >= 100 ){
+        if( m < 0 || m > 100 ){
             throw new InvalidMarksException("Marks should be in range 0 to 100");
         }
         System.out.println("Student Marks: " + m);

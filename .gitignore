@@ -1,2 +1,27 @@
 *.class
 *.exe
+
+# Maven build output
+target/
+
+# Database password file
+src/main/resources/db.properties
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Windows / Mac junk
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
