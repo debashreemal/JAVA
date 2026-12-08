@@ -1,3 +1,13 @@
+public class EmployeeAttendance {
+    public static void main(String[] args) {
+        Attendance a = new FullTime();
+        Attendance b = new PartTime();
+        a.markAttendance();
+        b.markAttendance();
+        a.displayAttendance();
+        b.displayAttendance();
+    }
+}
 
 interface Attendance {
     void markAttendance();
@@ -29,15 +39,5 @@ class PartTime implements Attendance {
     }
 }
 
-public class EmployeeAttendance {
-    public static void main(String[] args) {
-        Attendance a = new FullTime();
-        Attendance b = new PartTime();
-        a.markAttendance();
-        b.markAttendance();
-        a.displayAttendance();
-        b.displayAttendance();
-    }
-}
 
 
