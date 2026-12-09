@@ -33,7 +33,9 @@ Edit:
 
 `src/main/resources/db.properties`
 
-Set the username and password that work in your local MySQL installation. The included password is only a placeholder for local training.
+Set the username and password that work in your local MySQL installation. The application also accepts `DB_URL`, `DB_USERNAME` and `DB_PASSWORD` environment variables, which take precedence over `db.properties`. Prefer environment variables for real credentials so they are not stored in the project or packaged WAR.
+
+The included password is only a placeholder for local training. `Access denied for user` means MySQL rejected the configured account credentials or permissions; use an account that can connect to `academy_db` rather than assuming the MySQL `root` password.
 
 ## 3. Build
 

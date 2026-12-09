@@ -28,14 +28,19 @@ public final class DBConnection {
     }
 
     public static Connection getConnection() throws SQLException {
-        String url = PROPERTIES.getProperty("db.url");
-        String username = PROPERTIES.getProperty("db.username");
-        String password = PROPERTIES.getProperty("db.password");
+        String url = getSetting("DB_URL", "db.url");
+        String username = getSetting("DB_USERNAME", "db.username");
+        String password = getSetting("DB_PASSWORD", "db.password");
 
         if (url == null || username == null || password == null) {
-            throw new SQLException("Check db.properties: db.url, db.username and db.password are required.");
+            throw new SQLException("Configure DB_URL, DB_USERNAME and DB_PASSWORD or their db.properties equivalents.");
         }
 
         return DriverManager.getConnection(url.trim(), username.trim(), password);
+    }
+
+    private static String getSetting(String environmentVariable, String property) {
+        String value = System.getenv(environmentVariable);
+        return value != null && !value.isBlank() ? value : PROPERTIES.getProperty(property);
     }
 }
