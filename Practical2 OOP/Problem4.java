@@ -37,9 +37,6 @@ public class Problem4 {
             if (name.isEmpty()){
                 System.out.println("Blank name is not Allowed.");
             }
-            // if(find(name) != -1){
-            //     System.out.println("Duplicate name is not Allowed.");
-            // }
             else{
                 System.out.println("Duplicate name is not Allowed.");
             }
@@ -112,3 +109,4 @@ public class Problem4 {
         }
     }
 }
+
