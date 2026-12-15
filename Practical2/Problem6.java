@@ -1,4 +1,4 @@
-package Practical2_OOP;
+package Practical2;
 
 
 import java.util.ArrayList;

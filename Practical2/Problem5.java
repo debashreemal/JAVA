@@ -1,3 +1,4 @@
+package Practical2;
 public class Problem5 {
     public static void main(String[] args) {
        Student s = new Student("Debss", "deb@gmail.com", "9875626738", 101, "Java"); 
