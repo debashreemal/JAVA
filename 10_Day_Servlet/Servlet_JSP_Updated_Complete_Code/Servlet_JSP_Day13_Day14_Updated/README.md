@@ -1,6 +1,6 @@
 # Servlet & JSP Academy — Updated Student CRUD
 
-This is the updated Day 13–14 Maven WAR project for **Java 17+, Tomcat 10.1, Jakarta Servlet 6, JSP 3.1, JSTL 3 and MySQL 8**.
+This is the updated Day 13–14 Maven WAR project for **Java 25, Tomcat 10.1, Jakarta Servlet 6, JSP 3.1, JSTL 3 and MySQL 8**.
 
 ## Student table columns
 

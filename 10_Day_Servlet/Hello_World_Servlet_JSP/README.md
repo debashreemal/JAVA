@@ -1,13 +1,13 @@
 # Hello World using Servlet and JSP
 
-A beginner-friendly Maven WAR project for **Apache Tomcat 10.1.x** and **JDK 21**.
+A beginner-friendly Maven WAR project for **Apache Tomcat 10.1.x** and **JDK 25**.
 It uses Jakarta Servlet 6.0 and JSP/JSTL. The servlet receives a browser request,
 reads an optional `name` parameter, places a greeting in the request, and forwards
 to a JSP page to display it.
 
 ## 1. Prerequisites
 
-- JDK 21 installed
+- JDK 25 installed
 - Apache Maven installed and available as `mvn`
 - Apache Tomcat 10.1.x installed
 - Internet access for Maven to download dependencies on the first build
@@ -114,7 +114,7 @@ The JSP view is inside `WEB-INF` so users cannot open it directly by URL. The se
 - **404:** Confirm Tomcat is running, the WAR is inside `webapps`, and the URL uses the exact WAR context name.
 - **Port 8080 already in use:** Another process or Tomcat instance may already be using the port.
 - **`mvn` is not recognized:** Maven is not installed or its `bin` directory is not in PATH.
-- **Java version issue:** Check `java -version` and `mvn -version`. The project compiles to Java 17 bytecode and can be built with JDK 21.
+- **Java version issue:** Check `java -version` and `mvn -version`. The project compiles to Java 25 bytecode.
 - **Changes not visible:** Rebuild with `mvn clean package` and redeploy the new WAR.
 
 ## 9. Classroom exercises

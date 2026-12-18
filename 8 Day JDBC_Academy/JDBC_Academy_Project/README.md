@@ -3,7 +3,7 @@
 Runnable console CRUD project using your existing MySQL `academy_db` database.
 
 ## Requirements
-- JDK 17+ (JDK 21 is fine)
+- JDK 25
 - MySQL Server running on localhost port 3306
 - Maven 3.8+ (downloads Connector/J automatically)
 - Existing `academy_db` database with `students` and `courses` tables

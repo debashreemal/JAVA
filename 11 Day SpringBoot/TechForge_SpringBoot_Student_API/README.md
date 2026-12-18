@@ -4,7 +4,7 @@ A beginner-friendly Spring Boot REST API for teaching a 12-hour introduction to 
 
 ## Project technology
 
-- Java 21
+- Java 25
 - Spring Boot 4.2.0
 - Maven
 - Spring MVC REST (`spring-boot-starter-webmvc`)
@@ -13,12 +13,12 @@ A beginner-friendly Spring Boot REST API for teaching a 12-hour introduction to 
 - Jakarta Bean Validation
 - Embedded Tomcat (starts with the application)
 
-Spring Boot 4.2 requires Java 17 or newer and Maven 3.6.3 or newer. This project targets Java 21. You do **not** need to install or configure an external Tomcat server: Spring Boot starts its embedded server.
+Spring Boot 4.2 requires Java 17 or newer and Maven 3.6.3 or newer. This project targets Java 25. You do **not** need to install or configure an external Tomcat server: Spring Boot starts its embedded server.
 
 ## 1. Install and verify prerequisites
 
 Install:
-1. JDK 21 (not only JRE).
+1. JDK 25 (not only JRE).
 2. Apache Maven 3.6.3+ (Maven 3.9.x recommended).
 3. MySQL Server 8.x.
 4. MySQL Workbench (optional, recommended for importing SQL).
@@ -31,13 +31,13 @@ Verify Java:
 java -version
 javac -version
 ```
-Expected: Java 21.
+Expected: Java 25.
 
 Verify Maven:
 ```bat
 mvn -version
 ```
-The output should show Maven and Java 21. If Maven uses a different Java installation, correct `JAVA_HOME` and reopen the terminal.
+The output should show Maven and Java 25. If Maven uses a different Java installation, correct `JAVA_HOME` and reopen the terminal.
 
 Example Windows environment variables (adjust the JDK folder if yours differs):
 ```bat
@@ -296,7 +296,7 @@ Suggested delivery: two days × six hours, or three days × four hours.
 **Maven dependency download/build error**
 - Check internet access and Maven Central access.
 - Run `mvn -U clean package`.
-- Verify `mvn -version` uses JDK 21.
+- Verify `mvn -version` uses JDK 25.
 
 **404**
 - Confirm the app started successfully and use `/api/students`.

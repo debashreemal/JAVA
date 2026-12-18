@@ -10,7 +10,6 @@ public class Vehicle {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer vehicleId;
-
     private String brand;
     private String model;
     private String vehicleType;
