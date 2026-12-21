@@ -107,7 +107,6 @@ public class Problem1 {
     }
 }
 
-
 class InvalidPaymentException extends Exception{
         public InvalidPaymentException(String mesg){
             super(mesg);
