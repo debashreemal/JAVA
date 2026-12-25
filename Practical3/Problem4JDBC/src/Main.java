@@ -78,6 +78,7 @@ public class Main {
         }
     }
 
+    
     // only numbers above 0
     static int readNumber(String label) {
         while (true) {
